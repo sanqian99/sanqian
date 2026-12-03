@@ -1,0 +1,15 @@
+.hexo-python{--py-bg:#fff;--py-panel:#f6f8fa;--py-text:#243247;--py-border:#dce3eb;margin:24px 0;border:1px solid var(--py-border);border-radius:10px;overflow:hidden;background:var(--py-bg);color:var(--py-text)}
+[data-theme="dark"] .hexo-python{--py-bg:#18212c;--py-panel:#111923;--py-text:#e1e9f3;--py-border:#394554}
+.hexo-python__heading{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--py-panel);font:500 14px/1.6 sans-serif}
+.hexo-python__heading span{font-size:12px;opacity:.7}
+.hexo-python .hexo-python__code{display:block;width:100%;min-height:110px;box-sizing:border-box;border:0;border-radius:0;padding:14px;resize:vertical;background:var(--py-bg);color:var(--py-text);font:14px/1.65 Consolas,ui-monospace,monospace;tab-size:4;white-space:pre;overflow:auto}
+.hexo-python__code:focus{outline:2px solid #368ad1;outline-offset:-2px}
+.hexo-python__toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;padding:10px 14px;border-top:1px solid var(--py-border)}
+.hexo-python .hexo-python__toolbar button{padding:5px 14px;border:1px solid var(--py-border);border-radius:6px;background:var(--py-panel);color:var(--py-text);font:13px/1.6 sans-serif;cursor:pointer}
+.hexo-python .hexo-python__toolbar button[data-action="run"]{background:#1673b8;color:#fff;border-color:#1673b8}
+.hexo-python .hexo-python__toolbar button:disabled{opacity:.45;cursor:default}
+.hexo-python__status{font:12px/1.6 sans-serif;opacity:.8}
+.hexo-python pre.hexo-python__output{margin:0!important;padding:12px 14px!important;max-height:300px;overflow:auto;white-space:pre-wrap;word-break:break-word;background:var(--py-panel)!important;color:var(--py-text)!important;font:13px/1.6 Consolas,ui-monospace,monospace}
+.hexo-python__plots:not(:empty){display:grid;gap:14px;padding:14px;background:#fff}
+.hexo-python .hexo-python__plots img{display:block;max-width:100%;height:auto;margin:0 auto!important;background:#fff}
+.hexo-python__plots figure{margin:0!important}.hexo-python__plots figcaption{font:12px/1.6 sans-serif;text-align:right;color:#334155}.hexo-python__plots a{color:#1673b8}
